@@ -877,7 +877,10 @@ html.th-clean .slot-composer-tools .btn.round:has(> :is(svg, .icon):only-child) 
 @media (hover: hover) and (pointer: fine) {
   html.th-clean .slot-composer-tools .btn.round:has(> :is(svg, .icon):only-child):hover { color: var(--c-t1); }
 }
-html.th-clean .slot-composer-tools .btn.round > :is(svg, .icon) { width: 16px; height: 16px; }
+/* the core sizes plugin icons by tokens: 16 px in Clean, both the composer button and the ☰ menu */
+html.th-clean { --tool-icon: 16px; --nav-icon: 16px; }
+html.th-clean .slot-composer-tools .btn.round > :is(svg, .icon) { width: var(--tool-icon); height: var(--tool-icon); }
+html.th-clean .slot-composer-tools .btn.round:focus-visible { outline: 2px solid var(--c-ring); outline-offset: 2px; }
 html.th-clean .btn.round.send { width: 32px; height: 32px; background: var(--foreground); }
 @media (hover: hover) and (pointer: fine) {
   html.th-clean .btn.round.send:hover { background: color-mix(in oklch, var(--foreground) 85%, var(--background)); }
